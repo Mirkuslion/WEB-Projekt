@@ -28,4 +28,33 @@ echo "Celkový součet bodů: ".$sum;
 echo "<br>";
 echo "Aritmetický průměr bodů: ".$average;
 
+
+echo "<h2>Část D</h2>";
+$passed = 0;
+$failed = 0;
+foreach ($points as $point) {
+    if ($point >= 15) {
+        $passed++;
+    } else {
+        $failed++;
+    }
+}
+echo "Počet žáků, kteří test splnili: ".$passed;
+echo "<br>";
+echo "Počet žáků, kteří test nesplnili: ".$failed;
+
+echo "<h2>Část E</h2>";
+$excellent = 0;
+$max = $points[0];
+foreach ($points as $point) {
+    if ($point >= 25) {
+        $excellent++;
+    }
+    if ($point > $max) {
+        $max = $point;
+    }
+}
+echo "Počet žáků s alespoň 25 body: ".$excellent;
+echo "<br>";
+echo "Nejvyšší dosažený počet bodů: ".$max;
 ?>
