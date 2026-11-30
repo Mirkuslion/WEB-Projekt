@@ -1,3 +1,4 @@
+<h1>Ukol A</h1>
 <?php
 $name = "Mirko Vlach";     // string
 $age = 16;          // int
